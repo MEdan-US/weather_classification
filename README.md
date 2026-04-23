@@ -1,10 +1,12 @@
 # Weather Classification Project
 
-This project aims to perform weather classification using machine learning models. The system is designed to analyze weather patterns and classify them into different categories for accurate weather prediction and analysis.
+This project aims to perform weather classification using deep learning models. The system is designed to analyze weather patterns and classify them into different categories for accurate weather prediction and analysis.
 
+## Dataset
+[Weather Image Recognition-Kaggle](https://www.kaggle.com/datasets/jehanbhathena/weather-dataset)
 ## Features
 - **Weather Data Processing**: Tailored for processing and analyzing weather data.
-- **Machine Learning Models**: Utilizes various ML techniques to classify weather patterns effectively.
+- **Deep Learning Models**: Utilizes ResNet-121 architecture.
 - **Training on Labeled Data**: Built on a dataset labeled with weather categories, enabling the model to learn and predict weather conditions accurately.
 - **Performance Metrics**: Model performance evaluated using accuracy, precision, recall, and F1-score.
 
