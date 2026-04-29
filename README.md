@@ -39,6 +39,8 @@ To use the weather classification system:
 python -m streamlit run app.py
 ```
 2. Follow the prompts to input weather data for classification.
+## Demo
+<img width="615" height="545" alt="Screenshot 2026-04-29 204216" src="https://github.com/user-attachments/assets/426d057e-df65-4190-aada-38ba3e9988a7" />
 
 ## Acknowledgments
 - Thanks to the original authors of machine learning and deep learning models for their significant contributions to classification tasks.
